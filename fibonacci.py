@@ -1,7 +1,7 @@
 # fibonacci.py
 # Recursive functions - from exam 1
 #
-# Prasanna Madabushi
+# 
 #
 # 6.189 - Intro to Python
 
